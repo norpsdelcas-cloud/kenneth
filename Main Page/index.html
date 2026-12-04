@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="manifest" href="../manifest.json">
+    <meta name="theme-color" content="#0b1930">
+    
+    <title>PhilLaws</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="logo">⚖️</div>
+
+        <h1>PhilLaws</h1>
+        <p class="subtitle">Philippine Law Information System</p>
+
+        <form id="loginForm">
+            <label>Email Address</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" id="password"
+                   placeholder="Enter your password" required>
+
+            <button type="submit">LOGIN</button>
+        </form>
+
+        <p class="register">
+            Don't have an account?
+            <a href="#" id="registerLink">Register</a>
+        </p>
+
+        <p class="footer">© 2026 PhilLaws</p>
+    </div>
+
+    <script type="module" src="script.js"></script>
+    <script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function() {
+        navigator.serviceWorker.register("../service-worker.js")
+            .then(() => console.log("PhilLaws offline support ready"))
+            .catch(error => console.log("Service Worker error:", error));
+    });
+}
+</script>
+</body>
+</html>

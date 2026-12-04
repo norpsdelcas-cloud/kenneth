@@ -1,0 +1,90 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1930;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 380px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #d8ad54;
+    font-size: 35px;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    color: #aab6c8;
+    margin: 10px 0 35px;
+    font-size: 14px;
+}
+
+form {
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin: 15px 0 8px;
+    color: #e5c77f;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #394b65;
+    border-radius: 8px;
+    background: #172944;
+    color: white;
+    outline: none;
+    font-size: 15px;
+}
+
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    background: #d8ad54;
+    border: none;
+    border-radius: 8px;
+    color: #0b1930;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.register {
+    margin-top: 25px;
+    color: #aab6c8;
+    font-size: 14px;
+}
+
+a {
+    color: #e5c77f;
+    text-decoration: none;
+}
+
+.footer {
+    margin-top: 55px;
+    color: #697991;
+    font-size: 12px;
+}
