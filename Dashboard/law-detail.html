@@ -1,0 +1,103 @@
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="manifest" href="../manifest.json">
+    <meta name="theme-color" content="#0b1930">
+
+    <title>PhilLaws - Law Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <header class="top-header">
+        <div>
+            <h2>⚖️ PhilLaws</h2>
+            <p>Republic Acts Library</p>
+        </div>
+
+        <button class="profile-btn"
+            onclick="history.back()">←</button>
+    </header>
+
+    <main class="dashboard-content">
+
+        <p class="gold-text">REPUBLIC ACT INFORMATION</p>
+
+        <div class="law-detail-header">
+            <h1 id="detailNumber">RA 9262</h1>
+            <p id="detailTitle"></p>
+        </div>
+
+        <section class="detail-section">
+            <h2>📖 Description</h2>
+            <p id="detailDescription"></p>
+        </section>
+
+        <section class="detail-section">
+            <h2>💡 Simplified Explanation</h2>
+            <p id="detailExplanation"></p>
+        </section>
+
+        <section class="detail-section">
+            <h2>📅 Important Dates</h2>
+            <p id="detailApproved"></p>
+            <p id="detailPublished"></p>
+            <p id="detailEffectivity"></p>
+        </section>
+
+        <section class="detail-section">
+            <h2>⚖️ Key Provisions</h2>
+            <ul id="detailProvisions"></ul>
+        </section>
+
+        <section class="detail-section">
+            <h2>⚠️ Penalties</h2>
+            <p id="detailPenalties"></p>
+        </section>
+
+        <section class="detail-section">
+            <h2>📚 Legal Reference</h2>
+            <p>Read the complete and original Republic Act:</p>
+
+            <a
+                id="officialSource"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer">
+                View Official Legal Source →
+            </a>
+        </section>
+
+        <p class="legal-note">
+            PhilLaws is an educational information platform.
+            Refer to the official law and applicable legal
+            authorities for authoritative interpretation.
+        </p>
+
+    </main>
+
+    <!-- DASHBOARD JAVASCRIPT -->
+    <script type="module" src="script.js"></script>
+
+    <!-- AUTHENTICATION PROTECTION -->
+    <script type="module" src="auth-guard.js"></script>
+
+    <!-- SERVICE WORKER -->
+    <script>
+    if ("serviceWorker" in navigator) {
+        window.addEventListener("load", function() {
+            navigator.serviceWorker.register("../service-worker.js")
+                .then(() => console.log("PhilLaws offline support ready"))
+                .catch(error => console.log("Service Worker error:", error));
+        });
+    }
+    </script>
+
+</body>
+</html>

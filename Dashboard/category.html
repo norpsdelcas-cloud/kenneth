@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="manifest" href="../manifest.json">
+    <meta name="theme-color" content="#0b1930">
+    
+    <title>PhilLaws - Law Categories</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <header class="top-header">
+        <div>
+            <h2>⚖️ PhilLaws</h2>
+            <p>Republic Acts Library</p>
+        </div>
+
+        <button class="profile-btn"
+                onclick="location.href='dashboard.html'">
+            ←
+        </button>
+    </header>
+
+    <main class="dashboard-content">
+
+        <p class="gold-text">PHILIPPINE LAW LIBRARY</p>
+
+        <h1 id="categoryTitle"
+            style="font-size:27px; margin:15px 0;">
+            Law Category
+        </h1>
+
+        <p style="color:#aab6c8; margin-bottom:25px;">
+            Explore Republic Acts and learn more about Philippine laws.
+        </p>
+
+        <div id="lawCount"
+             style="color:#d8ad54; margin-bottom:15px; font-size:13px;">
+        </div>
+
+        <div id="lawList"></div>
+
+    </main>
+
+    <script type="module" src="script.js"></script>
+    <script type="module" src="auth-guard.js"></script>
+    
+    <script>
+    if ("serviceWorker" in navigator) {
+        window.addEventListener("load", function() {
+            navigator.serviceWorker.register("../service-worker.js")
+                .then(() => console.log("PhilLaws offline support ready"))
+                .catch(error => console.log("Service Worker error:", error));
+        });
+    }
+</script>
+</body>
+</html>

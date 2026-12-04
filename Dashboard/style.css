@@ -1,0 +1,272 @@
+
+/* PHILLAWS DASHBOARD */
+
+.dashboard-body {
+    display: block;
+    min-height: 100vh;
+    padding: 0 0 85px;
+    background: #0b1930;
+}
+
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 20px;
+    background: #101f38;
+    border-bottom: 1px solid #263953;
+}
+
+.top-header h2 {
+    color: #d8ad54;
+    font-size: 23px;
+}
+
+.top-header p {
+    color: #aab6c8;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.profile-btn {
+    width: 42px;
+    height: 42px;
+    margin: 0;
+    border-radius: 50%;
+    font-size: 22px;
+}
+
+.dashboard-content {
+    padding: 20px;
+}
+
+.welcome-section {
+    padding: 25px 0;
+}
+
+.gold-text {
+    color: #d8ad54;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.welcome-section h1 {
+    color: white;
+    font-size: 29px;
+    line-height: 1.4;
+    margin: 12px 0;
+}
+
+.welcome-section p:last-child {
+    color: #aab6c8;
+    font-size: 14px;
+}
+
+.search-section {
+    margin: 15px 0 30px;
+}
+
+.search-section input {
+    border-radius: 12px;
+    padding: 17px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 17px;
+}
+
+.section-heading h2 {
+    font-size: 19px;
+    color: white;
+}
+
+.section-heading span {
+    color: #d8ad54;
+    font-size: 11px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+}
+
+.category-card {
+    background: #172944;
+    border: 1px solid #354761;
+    border-radius: 13px;
+    padding: 17px 12px;
+    min-height: 125px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.category-card:active {
+    background: #263c5b;
+}
+
+.category-card span {
+    font-size: 27px;
+}
+
+.category-card h3 {
+    color: #e5c77f;
+    font-size: 14px;
+    margin: 12px 0 6px;
+}
+
+.category-card p {
+    color: #aab6c8;
+    font-size: 11px;
+}
+
+.featured-section {
+    margin-top: 35px;
+}
+
+.featured-card {
+    background: #172944;
+    border: 1px solid #354761;
+    border-left: 4px solid #d8ad54;
+    border-radius: 12px;
+    padding: 19px;
+    margin-bottom: 15px;
+}
+
+.featured-label {
+    color: #d8ad54;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.featured-card h3 {
+    color: white;
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+.featured-card p {
+    color: #aab6c8;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.featured-card button {
+    width: auto;
+    padding: 10px 17px;
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    background: #101f38;
+    border-top: 1px solid #354761;
+    padding: 12px 5px;
+    z-index: 10;
+}
+
+.bottom-nav a {
+    color: #aab6c8;
+    text-align: center;
+    font-size: 21px;
+    text-decoration: none;
+}
+
+.bottom-nav small {
+    display: block;
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+.bottom-nav .active {
+    color: #d8ad54;
+}
+
+@media (max-width: 360px) {
+    .category-card {
+        padding: 13px 9px;
+    }
+
+    .category-card h3 {
+        font-size: 12px;
+    }
+}
+
+/* REPUBLIC ACT DETAILS PAGE */
+
+.law-detail-header {
+    background: #172944;
+    border: 1px solid #354761;
+    border-left: 4px solid #d8ad54;
+    border-radius: 13px;
+    padding: 22px;
+    margin: 20px 0;
+}
+
+.law-detail-header h1 {
+    color: #d8ad54;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.law-detail-header p {
+    color: white;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.detail-section {
+    background: #172944;
+    border: 1px solid #354761;
+    border-radius: 12px;
+    padding: 19px;
+    margin: 15px 0;
+}
+
+.detail-section h2 {
+    color: #e5c77f;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.detail-section p,
+.detail-section li {
+    color: #c0cada;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.detail-section ul {
+    padding-left: 20px;
+}
+
+.detail-section li {
+    margin-bottom: 10px;
+}
+
+.detail-section a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #e5c77f;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.legal-note {
+    color: #8796ad;
+    font-size: 11px;
+    line-height: 1.6;
+    text-align: center;
+    margin: 25px 5px;
+}

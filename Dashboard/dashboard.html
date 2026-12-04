@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="manifest" href="../manifest.json">
+    <meta name="theme-color" content="#0b1930">
+    
+    <title>PhilLaws Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+    <header class="top-header">
+        <div>
+            <h2>⚖️ PhilLaws</h2>
+            <p>Philippine Law Information System</p>
+        </div>
+        <button class="profile-btn" onclick="logout()">↪</button>
+    </header>
+
+    <main class="dashboard-content">
+
+        <section class="welcome-section">
+            <p class="gold-text">WELCOME TO PHILLAWS</p>
+            <h1>Know Your Rights.<br>Understand the Law.</h1>
+            <p>Explore Philippine Republic Acts in one place.</p>
+        </section>
+
+        <section class="search-section">
+            <input type="search"
+                   id="lawSearch"
+                   placeholder="🔍 Search Republic Acts...">
+        </section>
+
+        <section class="category-section">
+            <div class="section-heading">
+                <h2>Law Categories</h2>
+                <span>05 Categories</span>
+            </div>
+
+            <div class="category-grid">
+
+                <div class="category-card" onclick="openCategory('Criminal Laws')">
+                    <span>⚖️</span>
+                    <h3>Criminal Laws</h3>
+                    <p>Crimes and penalties</p>
+                </div>
+
+                <div class="category-card" onclick="openCategory('Human Rights')">
+                    <span>🛡️</span>
+                    <h3>Human Rights</h3>
+                    <p>Rights and protection</p>
+                </div>
+
+                <div class="category-card" onclick="openCategory('Labor Laws')">
+                    <span>💼</span>
+                    <h3>Labor Laws</h3>
+                    <p>Workers and employment</p>
+                </div>
+
+                <div class="category-card" onclick="openCategory('Environmental Laws')">
+                    <span>🌿</span>
+                    <h3>Environmental Laws</h3>
+                    <p>Nature and environment</p>
+                </div>
+
+                <div class="category-card" onclick="openCategory('Education Laws')">
+                    <span>🎓</span>
+                    <h3>Education Laws</h3>
+                    <p>Students and schools</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="featured-section">
+            <div class="section-heading">
+                <h2>Featured Republic Acts</h2>
+            </div>
+
+            <div class="featured-card">
+                <span class="featured-label">FEATURED LAW</span>
+                <h3>RA 9262</h3>
+                <p>Anti-Violence Against Women and Their Children Act of 2004</p>
+                <button onclick="showLaw('RA 9262')">
+                    Explore Law →
+                </button>
+            </div>
+
+            <div class="featured-card">
+                <span class="featured-label">FEATURED LAW</span>
+                <h3>RA 10173</h3>
+                <p>Data Privacy Act of 2012</p>
+                <button onclick="showLaw('RA 10173')">
+                    Explore Law →
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <nav class="bottom-nav">
+        <a href="dashboard.html" class="active">⌂<small>Home</small></a>
+        <a href="#" onclick="showSearch()">⌕<small>Search</small></a>
+        <a href="#" onclick="showBookmarks()">☆<small>Saved</small></a>
+        <a href="#" onclick="showAbout()">ⓘ<small>About</small></a>
+    </nav>
+
+    <script type="module" src="script.js"></script>
+    <script type="module" src="auth-guard.js"></script>
+    <script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function() {
+        navigator.serviceWorker.register("../service-worker.js")
+            .then(() => console.log("PhilLaws offline support ready"))
+            .catch(error => console.log("Service Worker error:", error));
+    });
+}
+</script>
+</body>
+</html>
