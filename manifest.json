@@ -1,0 +1,19 @@
+{
+  "name": "PhilLaws - Philippine Law Information System",
+  "short_name": "PhilLaws",
+  "description": "Learn and understand Philippine Republic Acts.",
+  "start_url": "./Main%20Page/index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1930",
+  "theme_color": "#0b1930",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
