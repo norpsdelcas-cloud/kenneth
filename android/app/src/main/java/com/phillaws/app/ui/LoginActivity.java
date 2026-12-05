@@ -4,6 +4,7 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.view.inputmethod.EditorInfo;
 import android.widget.EditText;
+import android.widget.ImageView;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -37,6 +38,8 @@ public class LoginActivity extends AppCompatActivity {
 
         emailField = findViewById(R.id.etEmail);
         passwordField = findViewById(R.id.etPassword);
+
+        HeroArt.bind((ImageView) findViewById(R.id.ivHeroArt));
 
         MaterialButton loginButton = findViewById(R.id.btnLogin);
         loginButton.setOnClickListener(v -> attemptLogin());

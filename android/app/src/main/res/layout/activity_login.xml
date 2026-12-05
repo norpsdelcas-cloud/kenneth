@@ -16,11 +16,12 @@
         android:paddingEnd="24dp"
         android:paddingBottom="32dp">
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/ic_justice"
-            android:textSize="62sp" />
+        <ImageView
+            android:id="@+id/ivHeroArt"
+            android:layout_width="168dp"
+            android:layout_height="168dp"
+            android:contentDescription="@string/hero_art_description"
+            android:scaleType="fitCenter" />
 
         <TextView
             android:layout_width="wrap_content"

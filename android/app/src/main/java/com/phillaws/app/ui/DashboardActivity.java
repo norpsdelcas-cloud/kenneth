@@ -2,9 +2,6 @@ package com.phillaws.app.ui;
 
 import android.content.Context;
 import android.content.Intent;
-import android.graphics.ImageDecoder;
-import android.graphics.drawable.Animatable;
-import android.graphics.drawable.Drawable;
 import android.os.Bundle;
 import android.text.Editable;
 import android.text.TextWatcher;
@@ -29,7 +26,6 @@ import com.phillaws.app.model.Law;
 import com.phillaws.app.ui.adapter.CategoryAdapter;
 import com.phillaws.app.ui.adapter.LawAdapter;
 
-import java.io.IOException;
 import java.util.List;
 import java.util.Locale;
 
@@ -108,24 +104,13 @@ public class DashboardActivity extends SessionActivity {
     }
 
     /**
-     * The artwork on the dashboard card can be a still or an animated GIF: ImageDecoder hands
-     * back an {@link Animatable} for animations, which is played straight away.
+     * The hero card focuses the search field on tap and eases in when the dashboard opens.
      */
     private void setupHeroCard() {
         View card = findViewById(R.id.heroCard);
         ImageView art = findViewById(R.id.ivHeroArt);
 
-        try {
-            ImageDecoder.Source source =
-                    ImageDecoder.createSource(getResources(), R.drawable.dashboard_hero);
-            Drawable artwork = ImageDecoder.decodeDrawable(source);
-            art.setImageDrawable(artwork);
-            if (artwork instanceof Animatable) {
-                ((Animatable) artwork).start();
-            }
-        } catch (IOException e) {
-            art.setImageResource(R.drawable.dashboard_hero);
-        }
+        HeroArt.bind(art);
 
         card.setOnClickListener(v -> focusSearch());
         card.setOnTouchListener((v, event) -> {
