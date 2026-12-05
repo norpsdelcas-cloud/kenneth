@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#0B1930</color>
+    <color name="header">#101F38</color>
+    <color name="card">#172944</color>
+    <color name="border">#354761</color>
+    <color name="border_input">#394B65</color>
+    <color name="gold">#D8AD54</color>
+    <color name="gold_light">#E5C77F</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AAB6C8</color>
+    <color name="text_body">#C0CADA</color>
+    <color name="text_muted">#8796AD</color>
+    <color name="ic_launcher_background">#0B1930</color>
+</resources>

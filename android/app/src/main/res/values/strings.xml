@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhilLaws</string>
+    <string name="app_title">⚖️ PhilLaws</string>
+    <string name="back">Back</string>
+    <string name="ic_justice">⚖️</string>
+    <string name="ic_logout">↪</string>
+    <string name="ic_back">←</string>
+    <string name="ic_home">⌂</string>
+    <string name="ic_search">⌕</string>
+    <string name="ic_saved">☆</string>
+    <string name="ic_about">ⓘ</string>
+    <string name="provision_bullet">• %1$s</string>
+    <string name="app_subtitle">Philippine Law Information System</string>
+    <string name="copyright">© 2026 PhilLaws</string>
+
+    <!-- Login -->
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="hint_email">Enter your email</string>
+    <string name="hint_password">Enter your password</string>
+    <string name="login">LOGIN</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="register">Register</string>
+    <string name="login_failed">Incorrect email or password.</string>
+    <string name="login_missing_fields">Please enter your email and password.</string>
+    <string name="login_invalid_email">Please enter a valid email address.</string>
+
+    <!-- Register -->
+    <string name="create_your_account">Create your account</string>
+    <string name="hint_register_email">Email address</string>
+    <string name="hint_register_password">Password (at least 6 characters)</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="create_account">Create Account</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="login_here">Login here</string>
+    <string name="register_password_short">Password must be at least 6 characters.</string>
+    <string name="register_password_mismatch">Passwords do not match.</string>
+    <string name="register_email_taken">This email is already registered.</string>
+    <string name="register_success">Account created successfully. You can log in now.</string>
+    <string name="register_failed">Registration failed. Please try again.</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_label">WELCOME TO PHILLAWS</string>
+    <string name="welcome_headline">Know Your Rights.\nUnderstand the Law.</string>
+    <string name="welcome_sub">Explore Philippine Republic Acts in one place.</string>
+    <string name="hint_search">🔍 Search Republic Acts…</string>
+    <string name="law_categories">Law Categories</string>
+    <string name="category_count">05 Categories</string>
+    <string name="category_count_format">%1$02d Categories</string>
+    <string name="featured_laws">Featured Republic Acts</string>
+    <string name="featured_label">FEATURED LAW</string>
+    <string name="republic_act_label">REPUBLIC ACT</string>
+    <string name="explore_law">Explore Law →</string>
+    <string name="view_law">View Law →</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_about">About</string>
+    <string name="logout">Log out</string>
+    <string name="logout_confirm">Are you sure you want to log out?</string>
+    <string name="cancel">Cancel</string>
+    <string name="search_results">Search results</string>
+    <string name="search_no_results">No Republic Acts match your search.</string>
+    <string name="search_results_count">%1$d Republic Act(s) found</string>
+
+    <!-- Category -->
+    <string name="library_subtitle">Republic Acts Library</string>
+    <string name="library_label">PHILIPPINE LAW LIBRARY</string>
+    <string name="library_intro">Explore Republic Acts and learn more about Philippine laws.</string>
+    <string name="law_count">%1$d Republic Act(s)</string>
+    <string name="category_empty">No Republic Acts available yet.</string>
+    <string name="year_label">Year: %1$d</string>
+
+    <!-- Law detail -->
+    <string name="law_info_label">REPUBLIC ACT INFORMATION</string>
+    <string name="description">📖 Description</string>
+    <string name="explanation">💡 Simplified Explanation</string>
+    <string name="important_dates">📅 Important Dates</string>
+    <string name="key_provisions">⚖️ Key Provisions</string>
+    <string name="penalties">⚠️ Penalties</string>
+    <string name="legal_reference">📚 Legal Reference</string>
+    <string name="legal_reference_hint">Read the complete and original Republic Act:</string>
+    <string name="official_source">View Official Legal Source →</string>
+    <string name="legal_note">PhilLaws is an educational information platform. Refer to the official law and applicable legal authorities for authoritative interpretation.</string>
+    <string name="date_approved">Date Approved: %1$s</string>
+    <string name="date_published">Date Published: %1$s</string>
+    <string name="effectivity">Effectivity: %1$s</string>
+    <string name="law_not_found">Law Not Found</string>
+    <string name="law_not_found_title">This Republic Act is not yet available.</string>
+    <string name="law_not_found_body">The requested law is not currently included in the PhilLaws database.</string>
+    <string name="no_source">No official source is available for this law.</string>
+    <string name="no_browser">No app can open this link.</string>
+
+    <!-- Bookmarks -->
+    <string name="save">☆ Save</string>
+    <string name="saved">★ Saved</string>
+    <string name="saved_laws">Saved Republic Acts</string>
+    <string name="bookmark_added">Saved to your list.</string>
+    <string name="bookmark_removed">Removed from your saved laws.</string>
+    <string name="saved_empty">You have not saved any Republic Acts yet.\nOpen a law and tap ☆ Save to keep it here.</string>
+
+    <!-- About -->
+    <string name="about_title">About PhilLaws</string>
+    <string name="about_body">PhilLaws\nPhilippine Law Information System\n\nLearn and understand Philippine Republic Acts.\n\nAll data is stored locally on this device.</string>
+    <string name="ok">OK</string>
+
+    <string name="hero_eyebrow">READY WHEN YOU ARE</string>
+    <string name="hero_title">Laws at your fingertips</string>
+    <string name="hero_subtitle">Search Republic Acts and open any section in seconds.</string>
+    <string name="hero_action">SEARCH THE LIBRARY</string>
+    <string name="hero_art_description">Illustration of a man holding a book of laws</string>
+
+</resources>
